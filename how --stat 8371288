@@ -1,0 +1,15 @@
+[33mcommit 391d211c30bdc5edaefb0d9a91d4d2cc73bc099c[m
+Author: Lucassilva2129 <lucastesilva21@gmail.com>
+Date:   Wed Sep 23 12:52:14 2026 -0300
+
+    Primeito commit Tecboard
+
+ Favicon-roxo-tecboard.svg             |  12 [32m++++[m
+ css/style.css                         | 113 [32m++++++++++++++++++++++++++++++++++[m
+ fonts/Poppins-Regular.ttf             | Bin [31m0[m -> [32m158240[m bytes
+ fonts/Unbounded-Bold.ttf              | Bin [31m0[m -> [32m371320[m bytes
+ img/Logo-tecboard-branco.png          | Bin [31m0[m -> [32m1426[m bytes
+ img/celulares-sobrepostos-desktop.png | Bin [31m0[m -> [32m291108[m bytes
+ img/celulares-sobrepostos-mobile.png  | Bin [31m0[m -> [32m85417[m bytes
+ index.html                            |  29 [32m+++++++++[m
+ 8 files changed, 154 insertions(+)
