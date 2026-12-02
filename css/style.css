@@ -23,8 +23,8 @@
 
 /* Estilo Desktop */
 body {
-  background-color: #fff;
-  color: #040404;
+  background-color: #0e1014;
+  color: #ffffff;
 }
 
 header img {
@@ -80,6 +80,10 @@ section img {
 @media (max-width: 768px) {
   header img {
     margin: 65px 0 0 60px;
+  }
+
+  h1 {
+    font-size: 64px;
   }
 
   p {
